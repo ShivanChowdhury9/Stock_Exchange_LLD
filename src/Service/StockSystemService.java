@@ -14,7 +14,9 @@ public class StockSystemService {
         this.userService=userService;
     }
 
+    public void dummyMethod(){
 
+    }
     public void placeOrder(Order order) {
         orderService.placeOrder(order);
     }
